@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>LOS BROS — DIGITAL UNIVERSE</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 50% 35%, #29200b 0%, #11100c 35%, #070707 75%);
+      color: #fff;
+      font-family: Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 7%;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .brand {
+      color: #e5c45b;
+      font-weight: 900;
+      letter-spacing: 3px;
+      font-size: 19px;
+    }
+
+    .status {
+      color: #c5a84b;
+      font-size: 11px;
+      letter-spacing: 2px;
+      border: 1px solid #8b7130;
+      padding: 9px 13px;
+      border-radius: 20px;
+    }
+
+    main {
+      min-height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 65px 20px;
+    }
+
+    .content {
+      max-width: 750px;
+      animation: appear 1.2s ease;
+    }
+
+    .logo {
+      width: 125px;
+      height: 125px;
+      margin: 0 auto 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #d5b34c;
+      border-radius: 28px;
+      transform: rotate(45deg);
+      box-shadow: 0 0 35px rgba(212,175,55,.18);
+    }
+
+    .logo span {
+      transform: rotate(-45deg);
+      color: #f1d477;
+      font-size: 48px;
+      font-weight: 900;
+      letter-spacing: -5px;
+    }
+
+    .subtitle {
+      color: #d4b451;
+      font-size: 12px;
+      letter-spacing: 5px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(35px, 8vw, 65px);
+      line-height: 1.1;
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    h1 span {
+      color: #dfbd52;
+    }
+
+    .description {
+      color: #aaa;
+      font-size: 16px;
+      line-height: 1.8;
+      max-width: 520px;
+      margin: 0 auto 35px;
+    }
+
+    .enter-button {
+      display: inline-block;
+      text-decoration: none;
+      background: linear-gradient(135deg, #f1d477, #b38b28);
+      color: #111;
+      font-weight: 900;
+      letter-spacing: 2px;
+      padding: 17px 38px;
+      border-radius: 7px;
+      transition: .3s;
+      box-shadow: 0 5px 25px rgba(212,175,55,.2);
+    }
+
+    .enter-button:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 35px rgba(212,175,55,.4);
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 45px;
+    }
+
+    .feature {
+      color: #c6b77e;
+      border: 1px solid rgba(212,175,55,.2);
+      background: rgba(255,255,255,.025);
+      border-radius: 8px;
+      padding: 13px 17px;
+      font-size: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      border-top: 1px solid rgba(212,175,55,.15);
+      color: #777;
+      font-size: 11px;
+      letter-spacing: 2px;
+    }
+
+    @keyframes appear {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media(max-width: 500px) {
+      header {
+        padding: 20px 5%;
+      }
+
+      .brand {
+        font-size: 14px;
+      }
+
+      .logo {
+        width: 105px;
+        height: 105px;
+      }
+
+      .logo span {
+        font-size: 40px;
+      }
+
+      .description {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="brand">LOS BROS</div>
+    <div class="status">● DIGITAL UNIVERSE</div>
+  </header>
+
+  <main>
+    <div class="content">
+
+      <div class="logo">
+        <span>LB</span>
+      </div>
+
+      <div class="subtitle">BIENVENIDO AL UNIVERSO</div>
+
+      <h1>
+        LOS BROS<br>
+        <span>DIGITAL UNIVERSE</span>
+      </h1>
+
+      <p class="description">
+        Un lugar. Catorce miembros. Un solo universo.
+        Comunidad, desafíos, competición y una economía
+        virtual propia. Todo conectado en un mismo lugar.
+      </p>
+
+      <a href="login.html" class="enter-button">
+        ENTRAR AL UNIVERSO →
+      </a>
+
+      <div class="features">
+        <div class="feature">🪙 DISCO COINS</div>
+        <div class="feature">🎮 MINIJUEGOS</div>
+        <div class="feature">🏆 RANKINGS</div>
+        <div class="feature">💬 CHAT GLOBAL</div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    LOS BROS — DIGITAL UNIVERSE © 2026
+    <br><br>
+    PRIVATE COMMUNITY · EST. 2026
+  </footer>
+
+</body>
+</html>
